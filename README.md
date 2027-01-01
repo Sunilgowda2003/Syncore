@@ -2,6 +2,10 @@
 
 # 💬 Syncore
 
+<a href="https://syncore-frontend-alpha.vercel.app" target="_blank">
+  🚀 Live Demo
+</a>
+
 ### Real-Time Chat & Communication Platform
 
 A modern full-stack messaging application built to bring people together through real-time conversations, group communication, file sharing, and audio/video calling.
