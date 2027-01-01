@@ -1,12 +1,12 @@
- <div align="center">
+﻿ <div align="center">
 
-# 💬 Syncore
+# ðŸ’¬ Syncore
 
 ### Real-Time Chat & Communication Platform
 
 A modern full-stack messaging application built to bring people together through real-time conversations, group communication, file sharing, and audio/video calling.
 
-**Connect. Communicate. Collaborate. — All in one place.**
+**Connect. Communicate. Collaborate. â€” All in one place.**
 
 [![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.2-brightgreen?logo=springboot)](https://spring.io/projects/spring-boot)
@@ -19,7 +19,7 @@ A modern full-stack messaging application built to bring people together through
 
 ---
 
-## 📌 Overview
+## ðŸ“Œ Overview
 
 **Syncore** is a full-stack real-time communication platform designed to provide a smooth and interactive messaging experience.
 
@@ -31,16 +31,16 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 
 ---
 
-## ✨ Key Features
+## âœ¨ Key Features
 
-### 🔐 Authentication & Account Management
+### ðŸ” Authentication & Account Management
 - User registration and sign-in.
 - JWT-based authentication.
 - Password-protected user accounts.
 - Profile information management.
 - Profile picture upload and removal.
 
-### 💬 Real-Time Messaging
+### ðŸ’¬ Real-Time Messaging
 - One-to-one conversations.
 - Real-time message delivery.
 - Message editing and deletion.
@@ -53,7 +53,7 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 - Message read receipts.
 - Online presence indicators.
 
-### 👥 Group Conversations
+### ðŸ‘¥ Group Conversations
 - Create group conversations.
 - Add and manage group members.
 - Group information and description management.
@@ -62,7 +62,7 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 - Group member and role management.
 - Group messaging and read receipts.
 
-### 📎 Media & File Sharing
+### ðŸ“Ž Media & File Sharing
 - Share images and files.
 - Send audio messages.
 - Share PDF documents.
@@ -70,7 +70,7 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 - Browse shared media, files, voice messages, and links.
 - View and download shared documents.
 
-### 📞 Voice & Video Communication
+### ðŸ“ž Voice & Video Communication
 - Voice calling.
 - Video calling.
 - Microphone controls.
@@ -80,7 +80,7 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 - Switch camera functionality.
 - Call status indicators.
 
-### ⚙️ Settings & Personalization
+### âš™ï¸ Settings & Personalization
 - Account settings.
 - Profile editing.
 - Light and dark themes.
@@ -90,7 +90,7 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 - Read receipt preferences.
 - Chat settings.
 
-### 🔎 Conversation Management
+### ðŸ”Ž Conversation Management
 - Search conversations.
 - Search messages.
 - Conversation details.
@@ -100,11 +100,11 @@ Syncore was developed as a full-stack portfolio project to demonstrate practical
 
 ---
 
-## 🖥️ Application Screenshots
+## ðŸ–¥ï¸ Application Screenshots
 
 The following screenshots showcase the actual Syncore application interface and its major features.
 
-### 🏠 Authentication & Welcome
+### ðŸ  Authentication & Welcome
 
 <table>
 <tr>
@@ -112,33 +112,33 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Sign In</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/welcome%20page.png" width="480" alt="Syncore Welcome Page"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sign%20in.png" width="480" alt="Syncore Sign In"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/welcome-page.png" width="480" alt="Syncore Welcome Page"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sign-in.png" width="480" alt="Syncore Sign In"></td>
 </tr>
 <tr>
 <th>Create Account</th>
 <th>Application Overview</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/account%20creation.png" width="480" alt="Syncore Account Creation"></td>
-<td align="center"><img src="Screenshots/features.png" width="480" alt="Syncore Application Features"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/account-creation.png" width="480" alt="Syncore Account Creation"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/features.png" width="480" alt="Syncore Application Features"></td>
 </tr>
 </table>
 
-### 💬 One-to-One Messaging
+### ðŸ’¬ One-to-One Messaging
 
 <table>
 <tr>
-<th width="50%">Direct Conversation – Alex</th>
-<th width="50%">Direct Conversation – Sunil</th>
+<th width="50%">Direct Conversation â€“ Alex</th>
+<th width="50%">Direct Conversation â€“ Sunil</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/alex%20chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
-<td align="center"><img src="Screenshots/sunil%20chat.png" width="480" alt="Syncore Direct Chat with Sunil"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/alex-chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sunil-chat.png" width="480" alt="Syncore Direct Chat with Sunil"></td>
 </tr>
 </table>
 
-### 👥 Group Conversations & Management
+### ðŸ‘¥ Group Conversations & Management
 
 <table>
 <tr>
@@ -146,20 +146,20 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Create New Group</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/group%20chat.png" width="480" alt="Syncore Group Conversation"></td>
-<td align="center"><img src="Screenshots/new%20group%20creation.png" width="480" alt="Syncore Create New Group"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-chat.png" width="480" alt="Syncore Group Conversation"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/new-group-creation.png" width="480" alt="Syncore Create New Group"></td>
 </tr>
 <tr>
 <th>Group Options</th>
 <th>Edit Group Details</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/group%20options.png" width="480" alt="Syncore Group Options"></td>
-<td align="center"><img src="Screenshots/group%20edit.png" width="480" alt="Syncore Edit Group Details"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-options.png" width="480" alt="Syncore Group Options"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-edit.png" width="480" alt="Syncore Edit Group Details"></td>
 </tr>
 </table>
 
-### 📎 Media & File Sharing
+### ðŸ“Ž Media & File Sharing
 
 <table>
 <tr>
@@ -167,12 +167,12 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Shared Media and Documents</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/media%20conversation.png" width="480" alt="Syncore Link Preview"></td>
-<td align="center"><img src="Screenshots/group%20chat.png" width="480" alt="Syncore File Sharing"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/media-conversation.png" width="480" alt="Syncore Link Preview"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-chat.png" width="480" alt="Syncore File Sharing"></td>
 </tr>
 </table>
 
-### 📞 Voice & Video Calling
+### ðŸ“ž Voice & Video Calling
 
 <table>
 <tr>
@@ -180,12 +180,12 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Video Call Interface</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/call.png" width="480" alt="Syncore Voice Call"></td>
-<td align="center"><img src="Screenshots/video%20call.png" width="480" alt="Syncore Video Call"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/call.png" width="480" alt="Syncore Voice Call"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/video-call.png" width="480" alt="Syncore Video Call"></td>
 </tr>
 </table>
 
-### 👤 Profile & Settings
+### ðŸ‘¤ Profile & Settings
 
 <table>
 <tr>
@@ -193,15 +193,15 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Account Settings</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/edit%20profile.png" width="480" alt="Syncore Edit Profile"></td>
-<td align="center"><img src="Screenshots/setting.png" width="480" alt="Syncore Account Settings"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/edit-profile.png" width="480" alt="Syncore Edit Profile"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/setting.png" width="480" alt="Syncore Account Settings"></td>
 </tr>
 <tr>
 <th colspan="2">Privacy Settings</th>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<img src="Screenshots/privacy.png" width="480" alt="Syncore Privacy Settings">
+<img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/privacy.png" width="480" alt="Syncore Privacy Settings">
 </td>
 </tr>
 </table>
@@ -209,7 +209,7 @@ The following screenshots showcase the actual Syncore application interface and 
 
 ---
 
-## 🛠️ Technology Stack
+## ðŸ› ï¸ Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -228,7 +228,7 @@ The following screenshots showcase the actual Syncore application interface and 
 
 ---
 
-## 🏗️ Application Architecture
+## ðŸ—ï¸ Application Architecture
 
 Syncore follows a frontend-backend architecture in which the React application communicates with the Spring Boot backend through REST APIs and real-time communication channels.
 
@@ -267,48 +267,48 @@ Syncore follows a frontend-backend architecture in which the React application c
 
 ---
 
-## 📂 Project Structure
+## ðŸ“‚ Project Structure
 
 The repository contains separate frontend and backend applications.
 
 ```text
 Syncore/
-│
-├── backend/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   └── com/
-│   │   │   │       └── connectnow/
-│   │   │   └── resources/
-│   │   │       └── application.properties
-│   │   └── test/
-│   ├── mvnw
-│   ├── mvnw.cmd
-│   └── pom.xml
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── ...
-│   ├── package.json
-│   └── vite.config.js
-│
-├── docs/
-│   └── screenshots/
-│
-├── .gitignore
-└── README.md
+â”‚
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ main/
+â”‚   â”‚   â”‚   â”œâ”€â”€ java/
+â”‚   â”‚   â”‚   â”‚   â””â”€â”€ com/
+â”‚   â”‚   â”‚   â”‚       â””â”€â”€ connectnow/
+â”‚   â”‚   â”‚   â””â”€â”€ resources/
+â”‚   â”‚   â”‚       â””â”€â”€ application.properties
+â”‚   â”‚   â””â”€â”€ test/
+â”‚   â”œâ”€â”€ mvnw
+â”‚   â”œâ”€â”€ mvnw.cmd
+â”‚   â””â”€â”€ pom.xml
+â”‚
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â”œâ”€â”€ pages/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â””â”€â”€ ...
+â”‚   â”œâ”€â”€ package.json
+â”‚   â””â”€â”€ vite.config.js
+â”‚
+â”œâ”€â”€ docs/
+â”‚   â””â”€â”€ screenshots/
+â”‚
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 *Note: The structure above highlights the main project directories. Individual source files and folders may vary as the application evolves.*
 
 ---
 
-## ⚙️ Getting Started
+## âš™ï¸ Getting Started
 
 Follow these instructions to run Syncore locally.
 
@@ -435,7 +435,7 @@ The frontend and backend should now be running locally.
 
 ---
 
-## 🔄 Real-Time Communication
+## ðŸ”„ Real-Time Communication
 
 Syncore uses multiple communication technologies to support its messaging and calling functionality.
 
@@ -453,7 +453,7 @@ The calling interface includes microphone, speaker, camera, screen-sharing, and 
 
 ---
 
-## 🔒 Security
+## ðŸ”’ Security
 
 Security is an important part of the Syncore application.
 
@@ -468,7 +468,7 @@ Security is an important part of the Syncore application.
 
 ---
 
-## 📱 Responsive Design
+## ðŸ“± Responsive Design
 
 The React frontend is designed to support different screen sizes and device layouts.
 
@@ -481,7 +481,7 @@ The interface has been tested at multiple viewport widths, including:
 
 ---
 
-## 🚀 Future Improvements
+## ðŸš€ Future Improvements
 
 Potential areas for future development include:
 
@@ -494,20 +494,20 @@ Potential areas for future development include:
 
 ---
 
-## 👨‍💻 Developer
+## ðŸ‘¨â€ðŸ’» Developer
 
 **Sunil J S**
 
-BE – Computer Science and Engineering | Java Full Stack Developer
+BE â€“ Computer Science and Engineering | Java Full Stack Developer
 
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/sunil-j-s-7b5435286/)
 - GitHub: [View my repositories](https://github.com/Sunilgowda2003)
 
 ---
 
-## ⭐ Support
+## â­ Support
 
-If you find this project interesting, consider giving the repository a ⭐ on GitHub.
+If you find this project interesting, consider giving the repository a â­ on GitHub.
 
 Your support and feedback are appreciated!
 
@@ -515,7 +515,7 @@ Your support and feedback are appreciated!
 
 <div align="center">
 
-### 💬 Syncore
+### ðŸ’¬ Syncore
 
 **Your Space. Your People. Your Conversations.**
 
