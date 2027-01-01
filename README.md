@@ -113,7 +113,7 @@ The following screenshots showcase the actual Syncore application interface and 
 </tr>
 <tr>
 <td align="center"><img src="Screenshots/welcome%20page.png" width="480" alt="Syncore Welcome Page"></td>
-<td align="center"><img src="Screenshots/sign%20in.png" width="480" alt="Syncore Sign In"></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sign%20in.png" width="480" alt="Syncore Sign In"></td>
 </tr>
 <tr>
 <th>Create Account</th>
