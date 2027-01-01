@@ -1,4 +1,4 @@
-﻿ <div align="center">
+ <div align="center">
 
 # ðŸ’¬ Syncore
 
@@ -112,16 +112,16 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Sign In</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/welcome-page.png" width="480" alt="Syncore Welcome Page"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sign-in.png" width="480" alt="Syncore Sign In"></td>
+<td align="center"><img src="./Screenshots/welcome-page.png" width="480" alt="Syncore Welcome Page"></td>
+<td align="center"><img src="./Screenshots/sign-in.png" width="480" alt="Syncore Sign In"></td>
 </tr>
 <tr>
 <th>Create Account</th>
 <th>Application Overview</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/account-creation.png" width="480" alt="Syncore Account Creation"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/features.png" width="480" alt="Syncore Application Features"></td>
+<td align="center"><img src="./Screenshots/account-creation.png" width="480" alt="Syncore Account Creation"></td>
+<td align="center"><img src="./Screenshots/features.png" width="480" alt="Syncore Application Features"></td>
 </tr>
 </table>
 
@@ -133,8 +133,8 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Direct Conversation â€“ Sunil</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/alex-chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/sunil-chat.png" width="480" alt="Syncore Direct Chat with Sunil"></td>
+<td align="center"><img src="./Screenshots/alex-chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
+<td align="center"><img src="./Screenshots/sunil-chat.png" width="480" alt="Syncore Direct Chat with Sunil"></td>
 </tr>
 </table>
 
@@ -146,16 +146,16 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Create New Group</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-chat.png" width="480" alt="Syncore Group Conversation"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/new-group-creation.png" width="480" alt="Syncore Create New Group"></td>
+<td align="center"><img src="./Screenshots/group-chat.png" width="480" alt="Syncore Group Conversation"></td>
+<td align="center"><img src="./Screenshots/new-group-creation.png" width="480" alt="Syncore Create New Group"></td>
 </tr>
 <tr>
 <th>Group Options</th>
 <th>Edit Group Details</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-options.png" width="480" alt="Syncore Group Options"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-edit.png" width="480" alt="Syncore Edit Group Details"></td>
+<td align="center"><img src="./Screenshots/group-options.png" width="480" alt="Syncore Group Options"></td>
+<td align="center"><img src="./Screenshots/group-edit.png" width="480" alt="Syncore Edit Group Details"></td>
 </tr>
 </table>
 
@@ -167,8 +167,8 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Shared Media and Documents</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/media-conversation.png" width="480" alt="Syncore Link Preview"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/group-chat.png" width="480" alt="Syncore File Sharing"></td>
+<td align="center"><img src="./Screenshots/media-conversation.png" width="480" alt="Syncore Link Preview"></td>
+<td align="center"><img src="./Screenshots/group-chat.png" width="480" alt="Syncore File Sharing"></td>
 </tr>
 </table>
 
@@ -180,8 +180,8 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Video Call Interface</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/call.png" width="480" alt="Syncore Voice Call"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/video-call.png" width="480" alt="Syncore Video Call"></td>
+<td align="center"><img src="./Screenshots/call.png" width="480" alt="Syncore Voice Call"></td>
+<td align="center"><img src="./Screenshots/video-call.png" width="480" alt="Syncore Video Call"></td>
 </tr>
 </table>
 
@@ -193,15 +193,15 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Account Settings</th>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/edit-profile.png" width="480" alt="Syncore Edit Profile"></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/setting.png" width="480" alt="Syncore Account Settings"></td>
+<td align="center"><img src="./Screenshots/edit-profile.png" width="480" alt="Syncore Edit Profile"></td>
+<td align="center"><img src="./Screenshots/setting.png" width="480" alt="Syncore Account Settings"></td>
 </tr>
 <tr>
 <th colspan="2">Privacy Settings</th>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<img src="https://raw.githubusercontent.com/Sunilgowda2003/Syncore/main/Screenshots/privacy.png" width="480" alt="Syncore Privacy Settings">
+<img src="./Screenshots/privacy.png" width="480" alt="Syncore Privacy Settings">
 </td>
 </tr>
 </table>
