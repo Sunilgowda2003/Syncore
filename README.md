@@ -270,6 +270,55 @@ Syncore follows a frontend-backend architecture in which the React application c
 
 ---
 
+
+---
+
+## ☁️ Deployment Architecture
+
+Syncore is deployed using cloud hosting platforms, with the frontend, backend, and database hosted separately.
+
+```text
+                 USERS / WEB BROWSERS
+                         |
+                         |
+                 Vercel (Frontend)
+                  React + Vite
+                         |
+              HTTPS REST API / WSS
+                         |
+                         |
+                Render (Backend)
+             Java 21 + Spring Boot
+                         |
+                +--------+--------+
+                |                 |
+           REST APIs          WebSocket
+                |                 |
+                +--------+--------+
+                         |
+                         |
+                  MySQL Database
+                    Filess.io
+```
+
+### Deployment Platforms
+
+| Component | Platform | Technology |
+|---|---|---|
+| Frontend | Vercel | React 19, Vite |
+| Backend | Render | Java 21, Spring Boot |
+| Database | Filess.io | MySQL 8.4 |
+| Real-Time Communication | Render | WebSocket, STOMP |
+| Audio & Video Calling | Browser-to-browser | WebRTC |
+
+### Live Deployment Links
+
+- **Frontend:** [Open Syncore](https://syncore-frontend-alpha.vercel.app/)
+- **Backend:** [Render Backend](https://syncore-sile.onrender.com/)
+
+**Note:** The backend uses environment variables for database credentials, JWT configuration, and frontend origin settings. Sensitive credentials are not stored in the GitHub repository.
+
+
 ## 📂 Project Structure
 
 The repository contains separate frontend and backend applications.
