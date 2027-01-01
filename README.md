@@ -537,7 +537,7 @@ The interface has been tested at multiple viewport widths, including:
 
 Potential areas for future development include:
 
-- Production deployment and infrastructure configuration.
+- Persistent cloud storage for uploaded images, videos, and files.
 - Persistent cloud storage for uploaded media.
 - Improved call reliability using production-ready signaling and TURN infrastructure.
 - Additional notification capabilities.
