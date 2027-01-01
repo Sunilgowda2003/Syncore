@@ -349,8 +349,8 @@ Syncore/
 │   ├── package.json
 │   └── vite.config.js
 │
-├── docs/
-│   └── screenshots/
+├───Screenshots/ 
+│
 │
 ├── .gitignore
 └── README.md
