@@ -112,15 +112,15 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Sign In</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/welcom page.png" width="480" alt="Syncore Welcome Page"></td>
-<td align="center"><img src="Screenshots/sign in.png" width="480" alt="Syncore Sign In"></td>
+<td align="center"><img src="Screenshots/welcome%20page.png" width="480" alt="Syncore Welcome Page"></td>
+<td align="center"><img src="Screenshots/sign%20in.png" width="480" alt="Syncore Sign In"></td>
 </tr>
 <tr>
 <th>Create Account</th>
 <th>Application Overview</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/account creation.png" width="480" alt="Syncore Account Creation"></td>
+<td align="center"><img src="Screenshots/account%20creation.png" width="480" alt="Syncore Account Creation"></td>
 <td align="center"><img src="Screenshots/features.png" width="480" alt="Syncore Application Features"></td>
 </tr>
 </table>
@@ -133,8 +133,8 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Direct Conversation – Sunil</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/alex chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
-<td align="center"><img src="Screenshots/sunil chat.png" width="480" alt="Syncore Direct Chat"></td>
+<td align="center"><img src="Screenshots/alex%20chat.png" width="480" alt="Syncore Direct Chat with Alex"></td>
+<td align="center"><img src="Screenshots/sunil%20chat.png" width="480" alt="Syncore Direct Chat with Sunil"></td>
 </tr>
 </table>
 
@@ -146,16 +146,16 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Create New Group</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/group chat.png" width="480" alt="Syncore Group Conversation"></td>
-<td align="center"><img src="Screenshots/new group creation.png" width="480" alt="Syncore Create New Group"></td>
+<td align="center"><img src="Screenshots/group%20chat.png" width="480" alt="Syncore Group Conversation"></td>
+<td align="center"><img src="Screenshots/new%20group%20creation.png" width="480" alt="Syncore Create New Group"></td>
 </tr>
 <tr>
 <th>Group Options</th>
 <th>Edit Group Details</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/group options.png" width="480" alt="Syncore Group Options"></td>
-<td align="center"><img src="Screenshots/group edit.png" width="480" alt="Syncore Edit Group Details"></td>
+<td align="center"><img src="Screenshots/group%20options.png" width="480" alt="Syncore Group Options"></td>
+<td align="center"><img src="Screenshots/group%20edit.png" width="480" alt="Syncore Edit Group Details"></td>
 </tr>
 </table>
 
@@ -167,8 +167,8 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Shared Media and Documents</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/media conversation.png" width="480" alt="Syncore Link Preview"></td>
-<td align="center"><img src="Screenshots/group chat.png" width="480" alt="Syncore File Sharing"></td>
+<td align="center"><img src="Screenshots/media%20conversation.png" width="480" alt="Syncore Link Preview"></td>
+<td align="center"><img src="Screenshots/group%20chat.png" width="480" alt="Syncore File Sharing"></td>
 </tr>
 </table>
 
@@ -181,7 +181,7 @@ The following screenshots showcase the actual Syncore application interface and 
 </tr>
 <tr>
 <td align="center"><img src="Screenshots/call.png" width="480" alt="Syncore Voice Call"></td>
-<td align="center"><img src="Screenshots/video call.png" width="480" alt="Syncore Video Call"></td>
+<td align="center"><img src="Screenshots/video%20call.png" width="480" alt="Syncore Video Call"></td>
 </tr>
 </table>
 
@@ -193,7 +193,7 @@ The following screenshots showcase the actual Syncore application interface and 
 <th width="50%">Account Settings</th>
 </tr>
 <tr>
-<td align="center"><img src="Screenshots/edit profile.png" width="480" alt="Syncore Edit Profile"></td>
+<td align="center"><img src="Screenshots/edit%20profile.png" width="480" alt="Syncore Edit Profile"></td>
 <td align="center"><img src="Screenshots/setting.png" width="480" alt="Syncore Account Settings"></td>
 </tr>
 <tr>
@@ -205,6 +205,7 @@ The following screenshots showcase the actual Syncore application interface and 
 </td>
 </tr>
 </table>
+
 
 ---
 
